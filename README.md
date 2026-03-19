@@ -1,2 +1,3 @@
-# story-timer
-Story Timer
+# Story Timer
+
+- [References](./REFERENCES.md)
